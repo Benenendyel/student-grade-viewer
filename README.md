@@ -20,3 +20,24 @@ A simple full-stack project built to practice **React.js + Tailwind CSS** on the
 | GET    | `/api/students` | Get all students and grades |
 | POST   | `/api/students` | Add a new student           |
 | DELETE | `/api/students` | Remove a student            |
+
+---
+
+## 🚀 Running Locally
+
+**Prerequisites:** Node.js, Java, Maven
+
+**Frontend**
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+**Backend**
+
+```bash
+cd backend
+mvn spring-boot:run
+```
